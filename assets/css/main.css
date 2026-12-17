@@ -326,6 +326,18 @@ input, select, textarea {
 
 .skill-icon span {
 	font-size: 0.7em;
+	white-space: nowrap;
+}
+
+.skill-icon img {
+	aspect-ratio: 1 / 1;
+	object-fit: contain;
+}
+
+.skill-also {
+	margin: 0.5em 0 0 0;
+	font-size: 0.85em;
+	color: #555;
 }
 
 /* .skill-icon:hover {
@@ -2802,6 +2814,53 @@ input, select, textarea {
 
 			#main > section.five {
 				background-color: #061222;
+			}
+
+			#main > section.six {
+				background-color: #ffffff;
+			}
+
+			.job {
+				max-width: 52em;
+				margin: 0 auto;
+				text-align: left;
+			}
+
+			.job-head h3 {
+				margin: 0;
+				color: #061222;
+			}
+
+			.job-formerly {
+				font-weight: 400;
+				color: #666;
+			}
+
+			.job-meta {
+				margin: 0 0 1em 0;
+				color: #666;
+				font-size: 0.9em;
+			}
+
+			.job-list {
+				margin: 0 0 1em 0;
+				padding-left: 1.2em;
+				list-style: disc;
+			}
+
+			.job-list li {
+				margin-bottom: 0.6em;
+			}
+
+			.job-list strong {
+				color: #061222;
+				font-weight: 600;
+			}
+
+			.job-stack {
+				margin: 0;
+				color: #0b4a6f;
+				font-size: 0.85em;
 			}
 
 			.email {
