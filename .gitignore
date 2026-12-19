@@ -2,3 +2,6 @@
 Thumbs.db
 desktop.ini
 node_modules/
+
+# Local-only files, never published
+_private/
