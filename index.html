@@ -34,7 +34,7 @@
 								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
 								<li><a href="#about" id="about-link"><span class="icon solid fa-user">About Me</span></a></li>
 								<li><a href="#experience" id="experience-link"><span class="icon solid fa-briefcase">Experience</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">My Projects</span></a></li>
+								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Projects</span></a></li>
 								<li><a href="#other-skills" id="other-skills-link"><span class="icon solid fa-th">My Other Works</span></a></li>
 								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
 							</ul>
@@ -69,6 +69,7 @@
 								<!-- <p>Welcome!</p> -->
 								<h2 class="alt"><strong>Sean Woodruff</strong></h2>
 								<p class="subheader">Frontend Engineer</p>
+								<p class="availability">Open to frontend roles &middot; NYC/NJ or remote</p>
 							</header>
 
 
@@ -77,7 +78,7 @@
 							</footer>
 
 							<!-- <footer>
-								<a href="#portfolio" class="button scrolly">Check out my work!</a>
+								<a href="#experience" class="button scrolly">Check out my work!</a>
 							</footer> -->
 
 						</div>
@@ -100,6 +101,10 @@
 								I'm a frontend engineer in Hoboken, NJ. For the past six years I've built a high-traffic, real-time
 								sportsbook in React and TypeScript at LeoVegas Group (formerly Tipico US), shipping features end to end
 								with Product, Design, and native mobile engineers.
+							</p>
+							<p>
+								I use AI tools like Claude every day for debugging, digging into unfamiliar code, and refactoring, and I
+								review and test everything before it ships. I'm currently learning to build AI agents with the Claude API.
 							</p>
 							<p>
 								Before engineering, I studied Cinema Studies at NYU and worked in film and TV, then made the switch
@@ -152,7 +157,7 @@
 											</li>
 
 									</ul>
-									<p class="skill-also">Also worked with: Node.js, Express, Ruby on Rails, PostgreSQL, MongoDB, Next.js, Python</p>
+									<p class="skill-also">Also worked with: Node.js, Express, Ruby on Rails, PostgreSQL, MongoDB, Next.js, Python, Claude</p>
 							</div>
 
 						</div>
@@ -174,15 +179,16 @@
 
 								<p>
 									I joined Tipico US as a junior frontend engineer when the company had fewer than 50 people, and spent
-									six years building and maintaining its real-time sportsbook in React and TypeScript.
+									six years building and maintaining its real-time sportsbook in React and TypeScript. My team had the
+									highest throughput in a 342-engineer org: 2.3&times; the company average PRs per engineer.
 								</p>
 
 								<ul class="job-list">
-									<li><strong>Stream Bet Overlay:</strong> led frontend development of a feature that lets users place bets over fullscreen live video. Built a custom fullscreen layer around native app restrictions and worked with iOS/Android engineers and QA to bring it to web and in-app WebViews. It launched to a limited test group in 2026.</li>
-									<li><strong>Player Lineup:</strong> built end to end: team formations, player-specific betting markets, live substitutions, and analytics.</li>
+									<li><strong>Stream Bet Overlay:</strong> led frontend development of a feature, now live on mobile web, that lets users place bets over fullscreen live video. Built a simulated fullscreen to work around native WebView restrictions and worked with iOS/Android engineers on the native app version.</li>
+									<li><strong>Player Lineup:</strong> built end to end, now in production for a limited group of users: team formations, player-specific betting markets, live substitutions, and analytics.</li>
 									<li><strong>Horse racing:</strong> delivered the horse racing betting experience and reworked event loading to fetch event counts for seven days and full events only for the selected day, expanding coverage from one or two days to seven without large payloads.</li>
-									<li><strong>Global betting modal:</strong> combined separate betting entry points into one shared modal for a faster, more consistent experience.</li>
-									<li><strong>State management:</strong> worked on moving legacy Redux/RxJS data fetching to React Query and shared UI state to Zustand (ongoing).</li>
+									<li><strong>Global betting modal:</strong> combined separate betting entry points into one shared modal for a simpler, more consistent experience.</li>
+									<li><strong>State management:</strong> worked on moving legacy Redux/RxJS data fetching to React Query and shared UI state to Zustand (in progress at handoff).</li>
 									<li><strong>Releases and on-call:</strong> ran weekly and hotfix releases on the Tech Guardian rotation, investigating production issues and Datadog performance and error alerts.</li>
 								</ul>
 
@@ -192,229 +198,92 @@
 						</div>
 					</section>
 
-				<!-- Portfolio -->
+				<!-- Earlier projects -->
 					<section id="portfolio" class="two">
 						<div class="container">
 
 							<header>
-								<h2 class="portfolio">Here Are My Projects!</h2>
+								<h2 class="portfolio">Earlier Projects</h2>
+								<p class="projects-sub">2019&ndash;2020, from volunteer work and App Academy</p>
 							</header>
 
-							<!-- <p class="portfolio">Here are my projects!</p> -->
-
-								<div class="project-container two">
-									<p class="item-caption">
-										The Giving Grape (formerly Corona Care USA) was a nonprofit that connected people who needed help with
-										people who could help, distributing grocery gift cards to those in need. The platform was built with
-										React-Redux and Ruby on Rails. As a volunteer software engineer (Apr&ndash;Dec 2020), I turned mockups into a
-										responsive, mobile-friendly frontend and updated backend functionality for new features, including a
-										community donation pool (shipped in under three days) and user verification with Twilio's Verify API.
-									</p>
-								
-									<article class="item project">
-										<header class="header-one">
-											<h3>
-												<!-- The Giving Grape -->
-												<div class="logo-container">
-													<img class="image logo" src="images/givinggrape/logo.png" alt="" />
-												</div>
-											</h3>
-										</header>
-										<!-- <a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a> -->
-										<div id="images3">
-											<img class="image fit" src="images/givinggrape/home.png" alt="" />
-											<a href="#" class="image fit"><img src="images/givinggrape/donate.png" alt="" /></a>
-											<a href="#" class="image fit"><img src="images/givinggrape/requests.png" alt="" /></a>
-											<a href="#" class="image fit"><img src="images/givinggrape/gethelp.png" alt="" /></a>
-											<a href="#" class="image fit"><img src="images/givinggrape/home.png" alt="" /></a>
-											<!-- <a href="#" class="image fit"><img src="images/animetflix/search.png" alt="" /></a> -->
-										</div>
-								
-										<header class="header-two">
-											<h3></h3>
-										</header>
-									</article>
-								
-								
-								</div>
-
-								<div class="project-container one">
-									<article class="item project">
-										<header class="header-one">
-											<h3>
-												<!-- Animetflix -->
-												<div class="logo-container">
-													<img class="image logo" src="images/animetflix/animetflix_logo_blue.png" alt="" />
-												</div>
-											</h3>
-										</header>
-										<!-- <a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a> -->
-										<div id="images">
-											<img class="image fit" src="images/animetflix/home.png" alt="" />
-											<a href="#" class="image fit"><img src="images/animetflix/details.png" alt="" /></a>
-											<a href="#" class="image fit"><img src="images/animetflix/browse.png" alt="" /></a>
-											<a href="#" class="image fit"><img src="images/animetflix/profile.png" alt="" /></a>
-											<a href="#" class="image fit"><img src="images/animetflix/home.png" alt="" /></a>
-											<!-- <a href="#" class="image fit"><img src="images/animetflix/search.png" alt="" /></a> -->
-										</div>
-										
-										<header class="header-two">
-											<h3>
-												<a href="https://github.com/sswoodruff89/Animetflix" target="_blank">Repo</a>
-											
-											</h3>
-										</header>
-									</article>
-
-									<p class="item-caption">
-										Welcome to Animetflix, the hot new streaming service catered to your Anime viewing needs! The moment you sign up,
-										you
-										have access to a bountiful collection of Anime movies organized into toggleable carousels based on their genres.
-										Slide
-										back and forth across each list at the press of a button or search the database directly with a search input in the
-										header. See a movie you like and want to watch later? Just click the "My List" button and a new list will appear
-										before
-										your eyes on the browser filled with the movies you want to watch.
-									</p>
-									
-								</div>
-								<div class="project-container two">
-									<p class="item-caption">
-										UpNext is a one-stop-shop app where you log the movies and TV shows* you're interested in and automatically get
-										recommendations based on them. No more searching Google for what to watch next, because UpNext shows you
-										what's next!
-										<br />
-										<sub>*Added with UpNext 2.0</sub>
-										<!-- <br />
-										UPDATE (6/21/2020): 
-										<br />
-										UpNext 2.0 now features TV shows. Add primetime's newest hit or Netflix's latest binge to your interests and discover new series to add to your queue! -->
-									</p>
-									<article class="item project">
-										<header>
-											<h3>
-												<!-- UpNext -->
-											<div class="logo-container">
-												<img class="upnext-logo-main" src="images/upnext/logo_an.png" alt="logo" />
-											
-												<img class="upnext-logo-gray two dark" src="images/upnext/rarrow.png" alt="logo" />
-												<img class="upnext-logo-gray one dark" src="images/upnext/rarrow.png" alt="logo" />
-												<img class="upnext-logo-gray two slide" src="images/upnext/grarrow.png" alt="logo" />
-												<img class="upnext-logo-gray one slide" src="images/upnext/grarrow.png" alt="logo" />
-											</div>
-											</h3>
-										</header>
-
-
-										<div id="images2">
-											<img class="image fit" src="images/upnext/details.png" alt="" />
-
-											<a href="#" class="image fit"><img src="images/upnext/details.png" alt="details" /></a>
-											<a href="#" class="image fit"><img src="images/upnext/search.png" alt="search" /></a>
-											<a href="#" class="image fit"><img src="images/upnext/browse_desktop_tv.png" alt="browse" /></a>
-											<a href="#" class="image fit"><img src="images/upnext/browse_desktop.png" alt="browse" /></a>
-											
-										</div>
-										<header class="header-two">
-											<h3>
-												<a href="https://github.com/sswoodruff89/UpNextV2" target="_blank">Repo</a>
-												<!-- <a href="https://upnext-aa.herokuapp.com/" target="_blank">Live</a>
-												/
-												<a href="https://github.com/MannanK/UpNext" target="_blank">Repo</a> -->
-											
-											</h3>
-										</header>
-									</article>
-
-									
-								</div>
-
-									<div class="project-container one">
-										<article class="item project">
-											<header>
-												<h3>
-													<div class="logo-container">
-														<img class="fire-logo" src="images/firegirl/firegirl_logo.png" alt="" />
-													</div>
-												</h3>
-											</header>
-											<div id="images3">
-												<!-- <img class="image fit" src="https://media.giphy.com/media/QynCAaUmS8CflnSJc9/giphy.gif" alt="" /> -->
-												<img class="image fit" src="images/firegirl/firegirlhome.png" alt="" />
-												<a href="#" class="image fit"><img src="images/firegirl/firegirlhome.png" alt="" /></a>
-												<a href="#" class="image fit"><img src="https://media.giphy.com/media/ie7w1zALg0oq8lTyVO/giphy.gif" alt="" /></a>
-												<!-- <a href="#" class="image fit"><img src="https://media.giphy.com/media/XeXz7wCUNmnRm9hz0Z/giphy.gif" alt="" /></a> -->
-												<a href="#" class="image fit"><img src="https://media.giphy.com/media/QynCAaUmS8CflnSJc9/giphy.gif" alt="" /></a>
-											</div>
-											<header class="header-two">
-												<h3 >
-													<a href="https://sswoodruff89.github.io/FireGirl/" target="_blank">Live</a>
-													 / 
-													<a href="https://github.com/sswoodruff89/FireGirl" target="_blank">Repo</a>
-
-												</h3 >
-											</header>
-										</article>
-									
-										<p class="item-caption">
-											Fire Girl is a 2D action platformer that harkens back to the days of the NES. Play a
-											demo of Level 1 and defeat all enemies to proceed to the next screen until you come
-											face-to-face with a deadly boss battle. Or, test your might in survival mode, battling a
-											barrage of enemies in pursuit of a new high score!
-										</p>
-									
+							<div class="projects">
+								<article class="proj">
+									<div id="images3" class="proj-carousel">
+										<img class="image fit" src="images/givinggrape/home.png" alt="The Giving Grape screenshots" />
+										<a class="image fit"><img src="images/givinggrape/donate.png" alt="" /></a>
+										<a class="image fit"><img src="images/givinggrape/requests.png" alt="" /></a>
+										<a class="image fit"><img src="images/givinggrape/gethelp.png" alt="" /></a>
+										<a class="image fit"><img src="images/givinggrape/home.png" alt="" /></a>
 									</div>
-									<div class="row">
+									<div class="proj-body">
+										<div class="logo-container">
+											<img class="image logo" src="images/givinggrape/logo.png" alt="The Giving Grape" />
+										</div>
+										<p class="proj-meta">Volunteer &middot; 2020 &middot; React, Redux, Ruby on Rails</p>
+										<p>Frontend work for a nonprofit that gave grocery gift cards to people in need, including a community donation pool shipped in under three days.</p>
+									</div>
+								</article>
 
-								<div class="col-4 col-12-mobile">
-									<!-- <article class="item">
-										<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
-										<header>
-											<h3>Ipsum Feugiat</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
-										<header>
-											<h3>Rhoncus Semper</h3>
-										</header>
-									</article> -->
-								</div>
-								<!-- <div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
-										<header>
-											<h3>Animetflix</h3>
-										</header>
-												<p class="item-caption">
-													Welcome to Animetflix, the hot new streaming service catered to your Anime viewing needs! The moment you sign up, you
-													have access to a bountiful collection of Anime movies organized into toggleable carousels based on their genres. Slide
-													back and forth across each list at the press of a button or search the database directly with a search input in the
-													header. See a movie you like and want to watch later? Just click the "My List" button and a new list will appear before
-													your eyes on the browser filled with the movies you want to watch.
-												</p>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-										<header>
-											<h3>Natoque Vitae</h3>
-										</header>
-									</article>
-								</div>
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
-										<header>
-											<h3>Dolor Penatibus</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
-										<header>
-											<h3>Orci Convallis</h3>
-										</header>
-									</article>
-								</div> -->
+								<article class="proj">
+									<div id="images" class="proj-carousel">
+										<img class="image fit" src="images/animetflix/home.png" alt="Animetflix screenshots" />
+										<a class="image fit"><img src="images/animetflix/details.png" alt="" /></a>
+										<a class="image fit"><img src="images/animetflix/browse.png" alt="" /></a>
+										<a class="image fit"><img src="images/animetflix/profile.png" alt="" /></a>
+										<a class="image fit"><img src="images/animetflix/home.png" alt="" /></a>
+									</div>
+									<div class="proj-body">
+										<div class="logo-container">
+											<img class="image logo" src="images/animetflix/animetflix_logo_blue.png" alt="Animetflix" />
+										</div>
+										<p class="proj-meta">App Academy &middot; full stack, built in two weeks</p>
+										<p>A streaming site for anime movies, with genre carousels, search, and a &ldquo;My List&rdquo; for saving what to watch later.</p>
+										<p class="proj-links"><a href="https://github.com/sswoodruff89/Animetflix" target="_blank" rel="noopener">Repo</a></p>
+									</div>
+								</article>
+
+								<article class="proj">
+									<div id="images2" class="proj-carousel">
+										<img class="image fit" src="images/upnext/details.png" alt="UpNext screenshots" />
+										<a class="image fit"><img src="images/upnext/details.png" alt="" /></a>
+										<a class="image fit"><img src="images/upnext/search.png" alt="" /></a>
+										<a class="image fit"><img src="images/upnext/browse_desktop_tv.png" alt="" /></a>
+										<a class="image fit"><img src="images/upnext/browse_desktop.png" alt="" /></a>
+									</div>
+									<div class="proj-body">
+										<div class="logo-container upnext-logo">
+											<img class="upnext-logo-main" src="images/upnext/logo_an.png" alt="UpNext" />
+											<img class="upnext-logo-gray two dark" src="images/upnext/rarrow.png" alt="" />
+											<img class="upnext-logo-gray one dark" src="images/upnext/rarrow.png" alt="" />
+											<img class="upnext-logo-gray two slide" src="images/upnext/grarrow.png" alt="" />
+											<img class="upnext-logo-gray one slide" src="images/upnext/grarrow.png" alt="" />
+										</div>
+										<p class="proj-meta">Movie and TV recommendations</p>
+										<p>Log the movies and TV shows you&rsquo;re interested in and get recommendations for what to watch next.</p>
+										<p class="proj-links"><a href="https://github.com/sswoodruff89/UpNextV2" target="_blank" rel="noopener">Repo</a></p>
+									</div>
+								</article>
+
+								<article class="proj">
+									<div id="images3" class="proj-carousel">
+										<img class="image fit" src="images/firegirl/firegirlhome.png" alt="Fire Girl screenshots and gameplay" />
+										<a class="image fit"><img src="images/firegirl/firegirlhome.png" alt="" /></a>
+										<a class="image fit"><img src="https://media.giphy.com/media/ie7w1zALg0oq8lTyVO/giphy.gif" alt="" /></a>
+										<a class="image fit"><img src="https://media.giphy.com/media/QynCAaUmS8CflnSJc9/giphy.gif" alt="" /></a>
+									</div>
+									<div class="proj-body">
+										<div class="logo-container">
+											<img class="fire-logo" src="images/firegirl/firegirl_logo.png" alt="Fire Girl" />
+										</div>
+										<p class="proj-meta">Browser game</p>
+										<p>A 2D action platformer inspired by the NES, with a level that ends in a boss fight and a survival mode for high scores.</p>
+										<p class="proj-links">
+											<a href="https://sswoodruff89.github.io/FireGirl/" target="_blank" rel="noopener">Play</a>
+											<a href="https://github.com/sswoodruff89/FireGirl" target="_blank" rel="noopener">Repo</a>
+										</p>
+									</div>
+								</article>
 							</div>
 
 						</div>
@@ -490,7 +359,8 @@
 
 							<p>Feel free to reach out with opportunities, or if you would like to discuss any of my work, web development or otherwise.</p>
 							<div class="email">
-								Email: sswoodruff89@gmail.com
+								Email: <a href="mailto:sswoodruff89@gmail.com">sswoodruff89@gmail.com</a>
+								&middot; <a href="assets/Sean_Woodruff_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
 							</div>
 							<ul class="icons">
 								<li><a href="https://github.com/sswoodruff89" target="_blank" class="icon brands fa-github"><span

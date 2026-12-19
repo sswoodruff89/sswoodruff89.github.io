@@ -1859,6 +1859,8 @@ input, select, textarea {
 
 	}
 
+
+
 /* Image */
 
   #images {
@@ -1995,8 +1997,6 @@ input, select, textarea {
 #images3 a:nth-of-type(4) {
 	animation-delay: .5s;
 }
-
-
 	.image {
 		display: inline-block;
 		border: 0;
@@ -2473,29 +2473,6 @@ input, select, textarea {
 			}
 	
 
-	.project-container {
-		width: 100%;
-		display: flex;
-		align-items: center;
-		margin-bottom: 20px;
-	}
-
-	.item.project {
-		min-width: 45%;
-
-		/* height: 100%; */
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-	}
-
-	.item.project header h3{
-		color: #dedede;
-	}
-
-	.project-container .item-caption {
-		color: #dedede;
-	}
 
 	h3 a {
 		font-weight: bold;
@@ -2503,11 +2480,6 @@ input, select, textarea {
 
 	h3 a:hover {
 		color: #0099ff;
-	}
-	.item-caption {
-		padding: 0 2%;
-		text-align: start;
-		margin: 0;
 	}
 
 	/* .item:hover {
@@ -2770,6 +2742,18 @@ input, select, textarea {
 					letter-spacing: 0.1em;
 				}
 
+				header > .availability {
+					display: inline-block;
+					margin-top: 0.75em;
+					padding: 0.3em 1em;
+					border-radius: 2em;
+					background: rgba(6, 18, 34, 0.65);
+					color: #fff;
+					font-size: 0.75em;
+					font-weight: 600;
+					letter-spacing: 0.05em;
+				}
+
 				#main > section.dark a {
 					color: #fff;
 					border-color: inherit;
@@ -2866,6 +2850,156 @@ input, select, textarea {
 			.email {
 				color: #888;
 				font-weight: 400;
+			}
+
+		/* Earlier projects */
+
+			.projects-sub {
+				margin: -0.5em 0 0 0;
+				color: #8fa3b8;
+				font-size: 0.85em;
+			}
+
+			.projects {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 1.25em;
+				text-align: left;
+			}
+
+			/* Compact cards: carousel on the left, text on the right. */
+			.proj {
+				margin: 0;
+				display: flex;
+				overflow: hidden;
+				border: 1px solid rgba(255, 255, 255, 0.08);
+				border-radius: 10px;
+				background: #0b1626;
+				transition: border-color 250ms ease-out;
+			}
+
+			.proj:hover {
+				border-color: rgba(255, 255, 255, 0.25);
+			}
+
+			/* The original crossfade carousels, fitted to the card. */
+			.projects #images,
+			.projects #images2,
+			.projects #images3 {
+				flex: 0 0 calc(50% - 0.75em);
+				margin: 0.75em 0 0.75em 0.75em;
+				border-radius: 6px;
+				max-width: none;
+				height: auto;
+				aspect-ratio: 4 / 3;
+				align-self: center;
+				display: block;
+				overflow: hidden;
+			}
+
+			.proj-carousel > img,
+			.proj-carousel > a {
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				margin: 0;
+			}
+
+			.proj-carousel img {
+				display: block;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				object-position: top;
+			}
+
+			.proj-body {
+				flex: 1;
+				min-width: 0;
+				padding: 0.9em 1.1em 1em 1.1em;
+				color: #dedede;
+				font-size: 0.75em;
+				line-height: 1.55em;
+			}
+
+			.proj-body .logo-container {
+				justify-content: flex-start;
+				height: 32px;
+				margin-bottom: 0.5em;
+				overflow: hidden;
+			}
+
+			.proj-body .image.logo,
+			.proj-body .fire-logo {
+				max-height: 32px;
+				height: auto;
+			}
+
+			.proj-body .upnext-logo-main {
+				height: 32px;
+			}
+
+			/* Size the box to the logo so the arrow positions line up with the "x". */
+			.proj-body .logo-container.upnext-logo {
+				width: 123px;
+			}
+
+			.proj-body .upnext-logo-gray.one {
+				width: 14px;
+				left: 72%;
+			}
+
+			.proj-body .upnext-logo-gray.two {
+				width: 10px;
+				left: 66%;
+			}
+
+			.proj-body p {
+				margin: 0 0 0.5em 0;
+			}
+
+			.proj-meta {
+				color: #8fa3b8;
+				font-size: 0.9em;
+			}
+
+			.proj-links {
+				margin: 0.3em 0 0 0 !important;
+			}
+
+			.proj-links a {
+				margin-right: 1.25em;
+				font-weight: 600;
+				color: #5fb3ff;
+				border-bottom: none;
+			}
+
+			.proj-links a:hover {
+				color: #9fd2ff;
+			}
+
+			@media screen and (max-width: 1280px) {
+				.projects {
+					grid-template-columns: 1fr;
+				}
+			}
+
+			@media screen and (max-width: 736px) {
+				.proj {
+					flex-direction: column;
+				}
+
+				.projects #images,
+				.projects #images2,
+				.projects #images3 {
+					flex: none;
+					width: 100%;
+					aspect-ratio: 4 / 3;
+					margin: 0;
+					border-radius: 0;
+				}
 			}
 /* Wide */
 
@@ -3178,30 +3312,11 @@ input, select, textarea {
 				}
 		
 
-		.project-container.one{
-			flex-direction: column;
-			text-align: center;
-			margin-bottom: 2vh;
-		}
-
-
-		.project-container.two{
-			flex-direction: column-reverse;
-			text-align: center;
-		}
 	}
 
 /* Mobile */
 
 	@media screen and (max-width: 736px) {
-		.project-container.one{
-			flex-direction: column;
-			text-align: center;
-		}
-		.project-container.two{
-			flex-direction: column-reverse;
-			text-align: center;
-		}
 
 		/* Basic */
 
